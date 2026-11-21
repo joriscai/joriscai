@@ -6,9 +6,9 @@ Skills: VUE JS / REACT / JS / HTML / CSS
 ## Time Passed
 type | current | passed | total | progress
 ---|:--:|:--:| :--:|:---:
-Year|2026 | 324|365 | 88.76%
-Month|11|20|30|66.66%
-Work| 21(holiday) |15|21|71.42%
+Year|2026 | 325|365 | 89.04%
+Month|11|21|30|70%
+Work| 22(holiday) |15|21|71.42%
 
 
 ## Github
